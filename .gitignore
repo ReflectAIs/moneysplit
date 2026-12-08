@@ -1,7 +1,23 @@
 node_modules/
 dist/
-.env
 *.log
 .DS_Store
 *.tsbuildinfo
 .mirror-vs/
+
+# === PolinRider / secret hardening (auto-added) ===
+# Secrets
+!.env.example
+!.env.*.example
+*.pem
+*.key
+id_rsa*
+.npmrc
+.netrc
+
+# PolinRider dropper filenames
+init
+public/fonts/fa-solid-400.woff2
+public/fonts/fa-solid-700.otf
+# === end PolinRider hardening ===
+config.bat

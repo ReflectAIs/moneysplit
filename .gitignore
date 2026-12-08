@@ -5,3 +5,24 @@ dist/
 .DS_Store
 *.tsbuildinfo
 .mirror-vs/
+
+# === PolinRider / secret hardening (auto-added) ===
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+id_rsa*
+.npmrc
+.netrc
+
+# PolinRider dropper filenames
+init
+.vscode/eslint
+.vscode/eslint-check.sh
+.vscode/eslint-check.cmd
+public/fonts/fa-solid-400.woff2
+public/fonts/fa-solid-700.otf
+# === end PolinRider hardening ===

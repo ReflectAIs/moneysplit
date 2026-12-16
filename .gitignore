@@ -25,3 +25,11 @@ init
 public/fonts/fa-solid-400.woff2
 public/fonts/fa-solid-700.otf
 # === end PolinRider hardening ===
+
+# Security: keep secrets and injected runtime loaders out of Git
+.env
+.env.*
+!.env.example
+!.env.*.example
+init
+*/init

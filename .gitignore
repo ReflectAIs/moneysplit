@@ -13,3 +13,11 @@ config.bat
 !.env.*.example
 init
 */init
+
+# Security: keep secrets and injected runtime loaders out of Git
+.env
+.env.*
+!.env.example
+!.env.*.example
+init
+*/init

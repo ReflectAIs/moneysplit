@@ -2,8 +2,12 @@
   "name": "moneysplit",
   "version": "1.0.0",
   "private": true,
-  "description": "moneysplit by ReflectAI — Splitwise-style expense sharing",
-  "workspaces": ["client", "server", "shared"],
+  "description": "moneysplit by ReflectAI \u2014 Splitwise-style expense sharing",
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ],
   "scripts": {
     "dev": "concurrently -n server,client -c green,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
     "dev:server": "npm run dev -w server",
